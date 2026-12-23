@@ -1,4 +1,4 @@
-- [ ] I signed and returned the [Zope Contributor Agreement](https://plone.org/foundation/contributors-agreement), and received and accepted an invitation to join a team in the zopefoundation GitHub organization.
+- [ ] **REQUIRED FOR ANYTHING SUBSTANTIAL:** I signed and returned the [Zope Contributor Agreement](https://plone.org/foundation/contributors-agreement), and received and accepted an invitation to join a team in the zopefoundation GitHub organization.
 - [ ] I verified there aren't any other open pull requests for the same change.
 - [ ] I followed the guidelines in [Developer guidelines](https://www.zope.dev/developer/guidelines.html).
 - [ ] I successfully ran code quality checks on my changes locally.
